@@ -5,9 +5,11 @@ Application of Distributed Computing and Neural Networks for Energy Data Analysi
 
 ## Project Overview
 
-It explores the application of distributed computing, time series analysis and deep learning techniques for electricity demand analysis and forecasting.
-The primary focus is on Ireland's electricity demand. The project also includes a comparative analysis of five additional European countries to investigate differences in energy consumption patterns, seasonal trends and electricity demand behaviour.
-Traditional statistical models and advanced neural networks, including LSTM and GRU, were explored to analyse and forecast electricity demand.
+This project was developed as part of my MSc in Data Analytics at CCT College Dublin. It explores the application of distributed computing, time series analysis and deep learning techniques for energy data analysis and electricity demand forecasting.
+
+The primary focus is on Ireland, with a comparative analysis of five additional European countries: Austria, Belgium, Bulgaria, Germany and Denmark.
+
+The project investigates electricity demand patterns, seasonal trends and differences in energy consumption across six European countries. Traditional statistical models and neural networks, including ARIMA, SARIMA, LSTM and GRU, were explored for electricity demand forecasting.
 
 ## Project Objectives
 
@@ -25,11 +27,34 @@ Traditional statistical models and advanced neural networks, including LSTM and 
 The dataset was obtained from Open Power System Data (OPSD), based on the ENTSO-E Transparency Platform.
 
 - **Data period:** January 2015 – September 2020
-- **Frequency:** Hourly
-- **Primary country:** Ireland
-- **Data source:** https://open-power-system-data.org/
+- **Data frequency:** Hourly
+- **Primary country:** Ireland (IE)
+- **Comparative countries:** Austria (AT), Belgium (BE), Bulgaria (BG), Germany (DE) and Denmark (DK)
+- **Data source:** https://data.open-power-system-data.org/time_series/2020-10-06
 
-The dataset includes historical electricity demand, demand forecasts and wind energy generation.
+The selected dataset contains the following energy variables:
+
+- Actual electricity demand
+- Electricity demand forecasts
+- Wind energy generation, where available
+  
+## Cross-Country Energy Data Analysis
+
+A comparative analysis was conducted using electricity data from Austria, Belgium, Bulgaria, Germany and Denmark, alongside the primary analysis of Ireland.
+
+The analysis focused on historical electricity demand, demand forecasts and wind energy generation between 2015 and 2020.
+
+The following visualisation illustrates differences in electricity demand levels, seasonal patterns and fluctuations across the selected European countries.
+
+### Electricity Time Series Comparison
+
+The comparative visualisation provides insights into energy consumption patterns and supports the identification of seasonal trends, variations and potential anomalies in electricity data.
+
+## Comparative Energy Data Analysis
+
+A comparative analysis was conducted across six European countries to investigate differences and similarities in electricity demand, consumption patterns and seasonal behaviour.
+
+Data visualisation techniques were used to explore historical energy trends and compare electricity demand across the selected countries.
 
 ## Methodology
 
